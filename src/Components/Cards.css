@@ -1,0 +1,36 @@
+.cards-container{
+    border: 1px solid black;
+    padding: 10px;
+    min-height: 100px;
+    min-width: 500px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.card :hover{
+    transform: scale(1.2);
+    
+}
+.card{
+    width: 200px;
+    height: 300px;
+    border: 1px solid white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0, 0.3);
+    transition: transform 0.3s ease;
+    background-color: pink;
+}
+.card img{
+    display: block;
+    width: 100%;
+    height: 220px;
+    margin: 0 auto;
+    object-fit: contain;
+    padding-top: 10px;
+}
+.card h2, .card p{
+    margin: 6px 10px;
+    text-align: center;
+    color: black;
+}
